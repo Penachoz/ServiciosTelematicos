@@ -1,0 +1,12 @@
+@   IN  SOA maestro.empresa.local. admin.empresa.local. (
+        2025083101 ; Serial
+        3600       ; Refresh
+        1800       ; Retry
+        1209600    ; Expire
+        86400 )    ; Minimum TTL
+
+    IN  NS  maestro.empresa.local.
+
+1   IN  PTR maestro.empresa.local.
+2   IN  PTR esclavo.empresa.local.
+10  IN  PTR servidor.empresa.local.
